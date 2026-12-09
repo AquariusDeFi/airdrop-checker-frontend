@@ -1,7 +1,9 @@
 # Airdrop Checker Frontend
 
-Knowing if your wallet is eligible or not might be a bit confusing, especially if you haven’t used a wallet for some time or it was previously merged to reduce the number of wallets you held.  
-This tool will help you see which wallets are eligible for the airdrop.
+> [!IMPORTANT]
+> **Archived — no longer maintained.** The Initial Airdrop has ended and this eligibility checker has been retired: its API is offline and `airdrop.aqua.network` now redirects to [aqua.network](https://aqua.network/). The code is kept for reference only and is not deployed anywhere.
+
+This was the eligibility checker for the AQUA Initial Airdrop. It showed which Stellar wallets were eligible, including wallets that had not been used for some time or had been merged to reduce the number of wallets a person held.
 
 ![Airdrop Checker Tool](./example.png)
 
